@@ -6,7 +6,8 @@ description = "A FastAPI-like web framework in pat: typed routes, JSON, validati
 # the pat commit this project is built and checked with (pat warns when
 # run with another)
 [pat]
-commit = "7ecb7ee"
+commit = "1805943"
+version = "0.7.4"         # the oldest pat it supports
 
 [dependencies]
-patdyn = { path = "../patdyn/src" }
+patdyn = { github = "pat-language/patdyn", tag = "v0.1.0" }

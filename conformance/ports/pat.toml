@@ -5,8 +5,8 @@ description = "patapi ports of FastAPI's tutorial examples (conformance)"
 
 [dependencies]
 patapi = { path = "../../src" }
-patdyn = { path = "../../../patdyn/src" }
-patsql = { path = "../../../patsql/src" }
+patdyn = { github = "pat-language/patdyn", tag = "v0.1.0" }
+patsql = { github = "pat-language/patsql", tag = "v0.1.0" }
 
 [build]
 link = ["sqlite3"]

@@ -1,9 +1,20 @@
 # patapi
 
-A FastAPI-like web framework in [pat](../pat): typed handlers, request
+A FastAPI-like web framework in [pat](https://github.com/pat-language/pat): typed handlers, request
 validation, JSON in and out, OpenAPI 3.1 with Swagger UI, an HTTP/1.1
 server on `std.net` (one coroutine per connection, keep-alive, chunked
 bodies, size limits), middleware hooks, CORS, and a TestClient.
+
+## Use it
+
+In your project's `pat.toml` (pat 0.7.4 or later):
+
+```toml
+[dependencies]
+patapi = { github = "pat-language/patapi", tag = "v0.1.0" }
+```
+
+pat fetches it on the next build and records the commit in `pat.lock`.
 
 ## Quick start
 
@@ -256,7 +267,7 @@ app sets (`""` turns one off).
 
 ### Databases
 
-[patsql](../patsql) gives SQLModel's tables and sessions (SQLite today;
+[patsql](https://github.com/pat-language/patsql) gives SQLModel's tables and sessions (SQLite today;
 its SQL written for PostgreSQL and MySQL too): a session dependency with
 `yield`, a table class with its column settings in brackets
 (`id: Option[int[primary_key=true]] = None`), `session.add(hero)`
@@ -294,7 +305,7 @@ patapi/
 ```
 
 It depends on pat's std.json (the `Json` value) and on
-[patdyn](../patdyn): `patdyn.types` (type descriptions), `patdyn.typed`
+[patdyn](https://github.com/pat-language/patdyn): `patdyn.types` (type descriptions), `patdyn.typed`
 (values to and from JSON by type, typed dynamic calls, generators driven
 dynamically) and `patdyn.rich` (URLs, e-mail addresses, UUIDs).
 
