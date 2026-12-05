@@ -1,0 +1,12 @@
+[package]
+name = "ports"
+entry = "src/main.pat"
+description = "patapi ports of FastAPI's tutorial examples (conformance)"
+
+[dependencies]
+patapi = { path = "../../src" }
+patdyn = { path = "../../../patdyn/src" }
+patsql = { path = "../../../patsql/src" }
+
+[build]
+link = ["sqlite3"]

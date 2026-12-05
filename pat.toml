@@ -1,0 +1,12 @@
+[package]
+name = "patapi"
+entry = "src/patapi.pat"
+description = "A FastAPI-like web framework in pat: typed routes, JSON, validation, OpenAPI"
+
+# the pat commit this project is built and checked with (pat warns when
+# run with another)
+[pat]
+commit = "92eaace"
+
+[dependencies]
+patdyn = { path = "../patdyn/src" }

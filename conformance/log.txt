@@ -1,0 +1,2 @@
+notification for foo@example.com: some notificationfound query: some-query
+message to foo@example.com

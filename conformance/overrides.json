@@ -1,0 +1,52 @@
+{
+ "body_multiple_params.tutorial002": {
+  "missing": [
+   "several body parameters / Body(embed)"
+  ]
+ },
+ "body_multiple_params.tutorial003": {
+  "missing": [
+   "several body parameters / Body(embed)"
+  ]
+ },
+ "body_multiple_params.tutorial005": {
+  "missing": [
+   "several body parameters / Body(embed)"
+  ]
+ },
+ "cookie_param_models.tutorial003": {
+  "missing": [
+   "parameter models (a class of cookies or headers)"
+  ]
+ },
+ "dependencies.tutorial008b": {
+  "missing": [
+   "yield dependencies that see the handler's errors (pat has no generators)"
+  ]
+ },
+ "dependencies.tutorial008c": {
+  "missing": [
+   "yield dependencies that see the handler's errors (pat has no generators)"
+  ]
+ },
+ "dependencies.tutorial008d": {
+  "missing": [
+   "yield dependencies that see the handler's errors (pat has no generators)"
+  ]
+ },
+ "header_param_models.tutorial003": {
+  "missing": [
+   "parameter models (a class of cookies or headers)"
+  ]
+ },
+ "header_param_models.tutorial004": {
+  "missing": [
+   "parameter models (a class of cookies or headers)"
+  ]
+ },
+ "query_params_str_validations.tutorial015": {
+  "missing": [
+   "validators (AfterValidator)"
+  ]
+ }
+}

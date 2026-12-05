@@ -1,0 +1,4819 @@
+{
+ "background_tasks.tutorial001": {
+  "chapter": "background-tasks",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /send-notification/foo@example.com",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "background_tasks.tutorial002": {
+  "chapter": "background-tasks",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /send-notification/foo@example.com?q=some-query",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "bigger_applications.app.dependencies": {
+  "chapter": "bigger-applications",
+  "kind": "fragment",
+  "missing": []
+ },
+ "bigger_applications.app.internal.admin": {
+  "chapter": "bigger-applications",
+  "kind": "fragment",
+  "missing": []
+ },
+ "bigger_applications.app.main": {
+  "chapter": "bigger-applications",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /users?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/foo?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users?token=monica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/plumbus?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/bar?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/plumbus",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/bar?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/plumbus?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/plumbus?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/bar?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /admin/?token=jessica",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /admin/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "bigger_applications.app.routers.items": {
+  "chapter": "bigger-applications",
+  "kind": "fragment",
+  "missing": []
+ },
+ "bigger_applications.app.routers.users": {
+  "chapter": "bigger-applications",
+  "kind": "fragment",
+  "missing": []
+ },
+ "body_fields.tutorial001": {
+  "chapter": "body-fields",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/6",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_multiple_params.tutorial001": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5?q=bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5?q=bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_multiple_params.tutorial002": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_multiple_params.tutorial003": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_multiple_params.tutorial004": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_multiple_params.tutorial005": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial001": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial002": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial003": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial004": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial005": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial006": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial007": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /offers/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /offers/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /offers/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /offers/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /offers/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial008": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /images/multiple",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /images/multiple",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /images/multiple",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_nested_models.tutorial009": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /index-weights/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /index-weights/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_updates.tutorial001": {
+  "chapter": "body-updates",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/baz",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body_updates.tutorial002": {
+  "chapter": "body-updates",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/baz",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PATCH /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PATCH /items/bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body.tutorial001": {
+  "chapter": "body",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body.tutorial002": {
+  "chapter": "body",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body.tutorial003": {
+  "chapter": "body",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "body.tutorial004": {
+  "chapter": "body",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "cookie_param_models.tutorial001": {
+  "chapter": "cookie-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "cookie_param_models.tutorial002": {
+  "chapter": "cookie-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "cookie_param_models.tutorial003": {
+  "chapter": "cookie-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "cookie_params.tutorial001": {
+  "chapter": "cookie-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "cors.tutorial001": {
+  "chapter": "cors",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "OPTIONS /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "debugging.tutorial001": {
+  "chapter": "debugging",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial001": {
+  "chapter": "dependencies/index",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo&skip=5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo&skip=5&limit=30",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial002": {
+  "chapter": "dependencies/classes-as-dependencies",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo&skip=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=bar&limit=2",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=bar&skip=1&limit=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?limit=1&q=bar&skip=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial003": {
+  "chapter": "dependencies/classes-as-dependencies",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo&skip=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=bar&limit=2",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=bar&skip=1&limit=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?limit=1&q=bar&skip=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial004": {
+  "chapter": "dependencies/classes-as-dependencies",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo&skip=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=bar&limit=2",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=bar&skip=1&limit=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?limit=1&q=bar&skip=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial006": {
+  "chapter": "dependencies/dependencies-in-path-operation-decorators",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial007": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "fragment",
+  "missing": []
+ },
+ "dependencies.tutorial008": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "fragment",
+  "missing": []
+ },
+ "dependencies.tutorial008b": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/plumbus",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/portal-gun",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial008c": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/plumbus",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/portal-gun",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial008d": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/plumbus",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/portal-gun",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial008e": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial010": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "fragment",
+  "missing": []
+ },
+ "dependencies.tutorial012": {
+  "chapter": "dependencies/global-dependencies",
+  "kind": "fragment",
+  "missing": []
+ },
+ "dependencies.tutorial001_02": {
+  "chapter": "dependencies/index",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo&skip=5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo&skip=5&limit=30",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "dependencies.tutorial005": {
+  "chapter": "dependencies/sub-dependencies",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?q=foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "encoder.tutorial001": {
+  "chapter": "encoder",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/123",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PUT /items/345",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "extra_data_types.tutorial001": {
+  "chapter": "extra-data-types",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/ff97dd87-a4a5-4a12-b412-cde99f33e00e",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "extra_models.tutorial001": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /user/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "extra_models.tutorial002": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /user/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "extra_models.tutorial003": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/item1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/item2",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "extra_models.tutorial004": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "extra_models.tutorial005": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /keyword-weights/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "first_steps.tutorial001": {
+  "chapter": "first-steps",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /nonexistent",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "first_steps.tutorial003": {
+  "chapter": "first-steps",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /nonexistent",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "frontend.tutorial001": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial002": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial003": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial004": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial005": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial006": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "handling_errors.tutorial001": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "handling_errors.tutorial002": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items-header/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items-header/bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "handling_errors.tutorial003": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /unicorns/shinny",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /unicorns/yolo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "handling_errors.tutorial004": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/3",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/2",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "handling_errors.tutorial005": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "handling_errors.tutorial006": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/3",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/2",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "header_param_models.tutorial001": {
+  "chapter": "header-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "header_param_models.tutorial002": {
+  "chapter": "header-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "header_param_models.tutorial003": {
+  "chapter": "header-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "header_param_models.tutorial004": {
+  "chapter": "header-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "header_params.tutorial001": {
+  "chapter": "header-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "header_params.tutorial002": {
+  "chapter": "header-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "header_params.tutorial003": {
+  "chapter": "header-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "metadata.tutorial001": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "metadata.tutorial001_1": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "metadata.tutorial002": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   },
+   {
+    "request": "GET /api/v1/openapi.json",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "metadata.tutorial003": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   },
+   {
+    "request": "GET /docs",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /documentation",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /redoc",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "metadata.tutorial004": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "middleware.tutorial001": {
+  "chapter": "middleware",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_operation_configuration.tutorial001": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_operation_configuration.tutorial002": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_operation_configuration.tutorial002b": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_operation_configuration.tutorial003": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_operation_configuration.tutorial004": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_operation_configuration.tutorial005": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_operation_configuration.tutorial006": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /elements/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params_numeric_validations.tutorial001": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/42",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/123?item-query=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/invalid_id",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params_numeric_validations.tutorial002": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/42?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/123?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/invalid_id?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/42",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params_numeric_validations.tutorial002_non_an": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/42?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/123?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/invalid_id?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/42",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params_numeric_validations.tutorial003": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/42?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/123?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/invalid_id?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/42",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params_numeric_validations.tutorial003_non_an": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/42?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/123?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/invalid_id?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/42",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params_numeric_validations.tutorial004": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/42?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/1?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/invalid_id?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/0?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/42",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params_numeric_validations.tutorial005": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/1?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/1000?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/invalid_id?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/0?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/1001?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/42",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params_numeric_validations.tutorial006": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/0?q=&size=0.1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/1000?q=somequery&size=10.4",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/-1?q=somequery&size=5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/1001?q=somequery&size=5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/1?q=somequery&size=0.0",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/1?q=somequery&size=10.5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params.tutorial001": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/alice",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params.tutorial002": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/item1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params.tutorial003": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/alice",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params.tutorial003b": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /users",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params.tutorial004": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /files/home/johndoe/myfile.txt",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /files//home/johndoe/myfile.txt",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "path_params.tutorial005": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /models/alexnet",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /models/lenet",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /models/resnet",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /models/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_param_models.tutorial001": {
+  "chapter": "query-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/?limit=10&offset=5&order_by=updated_at&tags=tag1&tags=tag2",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?limit=150&offset=-1&order_by=invalid",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?limit=10&offset=5&order_by=updated_at&tags=tag1&tags=tag2&tool=plumbus",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_param_models.tutorial002": {
+  "chapter": "query-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/?limit=10&offset=5&order_by=updated_at&tags=tag1&tags=tag2",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?limit=150&offset=-1&order_by=invalid",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?limit=10&offset=5&order_by=updated_at&tags=tag1&tags=tag2&tool=plumbus",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_param_models.tutorial003": {
+  "chapter": "query-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/?limit=5&offset=10&tags=red&tags=blue&search=shirt",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "query_param_models.tutorial004": {
+  "chapter": "query-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/?limit=5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?start=2026-01-01&end=2026-01-31",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?start=2026-01-01",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial001": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=query",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial002": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=query",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial002_non_an": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=query",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial003": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=query",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=qu",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=qqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqqq",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial004": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fixedquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=nonregexquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial005": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=query",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fa",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial006": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fixedquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fa",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial006c": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=query",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=None",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=null",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fa",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial007": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fixedquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fa",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial008": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fixedquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fa",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial009": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?item-query=fixedquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fixedquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial010": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?item-query=fixedquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=fixedquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?item-query=nonregexquery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial011": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/?q=foo&q=bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial012": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?q=baz&q=foobar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial013": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/?q=foo&q=bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial014": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items?hidden_query=somevalue",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params_str_validations.tutorial015": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?id=isbn-9781529046137",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?id=isbn-nope",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items?id=wtf-yes",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params.tutorial001": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?skip=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/?skip=1&limit=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params.tutorial002": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/bar?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params.tutorial003": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/bar?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/baz?short=true",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo?short=0",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo?short=false",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo?short=off",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo?short=no",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo?short=FaLsE",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo?short=",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo?short=maybe",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params.tutorial004": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /users/123/items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/1/items/bar?q=somequery",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/42/items/baz?short=true",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params.tutorial005": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo?needy=very",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "query_params.tutorial006": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo?needy=very",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo?skip=a&limit=b",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_files.tutorial001": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /uploadfile/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_files.tutorial001_02": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /uploadfile/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /uploadfile/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_files.tutorial001_03": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /uploadfile/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_files.tutorial002": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /uploadfiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_files.tutorial003": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /uploadfiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_form_models.tutorial001": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_form_models.tutorial002": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_form_models.tutorial003": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /profiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /profiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_form_models.tutorial004": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /profiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /profiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_form_models.tutorial005": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /profiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /profiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /profiles/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /profiles/",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "request_form_models.tutorial006": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "request_form_models.tutorial007": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /contacts/",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "request_forms_and_files.tutorial001": {
+  "chapter": "request-forms-and-files",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /files/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_forms.tutorial001": {
+  "chapter": "request-forms",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /login/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "request_forms.tutorial002": {
+  "chapter": "request-forms",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /preferences/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /preferences/",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial001": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial001_01": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial002": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /user/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial003": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /user/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial003_01": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /user/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial003_02": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /portal",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /portal?teleport=true",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial003_03": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /teleport",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial003_04": {
+  "chapter": "response-model",
+  "kind": "fragment",
+  "missing": []
+ },
+ "response_model.tutorial003_05": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /portal",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /portal?teleport=true",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial004": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/bar",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/baz",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial005": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/bar/name",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/bar/public",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_model.tutorial006": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/bar/name",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/bar/public",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_status_code.tutorial001": {
+  "chapter": "response-status-code",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/?name=Test+Item",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "response_status_code.tutorial002": {
+  "chapter": "response-status-code",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/?name=Test+Item",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "schema_extra_example.tutorial001": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "schema_extra_example.tutorial002": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "schema_extra_example.tutorial003": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "schema_extra_example.tutorial004": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "schema_extra_example.tutorial005": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "PUT /items/5",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "security.tutorial001": {
+  "chapter": "security/get-current-user",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "security.tutorial002": {
+  "chapter": "security/get-current-user",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "security.tutorial004": {
+  "chapter": "security/oauth2-jwt",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /token",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /token",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /token",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /token",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me/items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "security.tutorial003": {
+  "chapter": "security/simple-oauth2",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /token",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /token",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /token",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /users/me",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "server_sent_events.tutorial001": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/stream",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/stream-no-async",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/stream-no-annotation",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/stream-no-async-no-annotation",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "server_sent_events.tutorial002": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/stream",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "server_sent_events.tutorial003": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /logs/stream",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "server_sent_events.tutorial004": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/stream",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/stream",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/stream",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "server_sent_events.tutorial005": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /chat/stream",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "sql_databases.tutorial001": {
+  "chapter": "sql-databases",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /heroes/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /heroes/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /heroes/999",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /heroes/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /heroes/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /heroes/?offset=1&limit=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "DELETE /heroes/999",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "sql_databases.tutorial002": {
+  "chapter": "sql-databases",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /heroes/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /heroes/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /heroes/1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /heroes/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /heroes/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /heroes/?offset=1&limit=1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PATCH /heroes/1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "DELETE /heroes/1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "PATCH /heroes/1",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "static_files.tutorial001": {
+  "chapter": "static-files",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /static/sample.txt",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /static/non_existent_file.txt",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "stream_json_lines.tutorial001": {
+  "chapter": "stream-json-lines",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /items/stream",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/stream-no-async",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/stream-no-annotation",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/stream-no-async-no-annotation",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "app_testing.app_a.main": {
+  "chapter": "testing",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ },
+ "app_testing.app_a.test_main": {
+  "chapter": "testing",
+  "kind": "fragment",
+  "missing": []
+ },
+ "app_testing.app_b.main": {
+  "chapter": "testing",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "POST /items/",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/baz",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /items/foo",
+    "openapi": false,
+    "diffs": []
+   }
+  ]
+ },
+ "app_testing.app_b.test_main": {
+  "chapter": "testing",
+  "kind": "fragment",
+  "missing": []
+ },
+ "app_testing.tutorial001": {
+  "chapter": "testing",
+  "kind": "app",
+  "missing": [],
+  "requests": [
+   {
+    "request": "GET /",
+    "openapi": false,
+    "diffs": []
+   },
+   {
+    "request": "GET /openapi.json",
+    "openapi": true,
+    "diffs": []
+   }
+  ]
+ }
+}

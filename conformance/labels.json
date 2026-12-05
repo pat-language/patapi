@@ -1,0 +1,1404 @@
+{
+ "background_tasks.tutorial001": {
+  "chapter": "background-tasks",
+  "kind": "app",
+  "missing": [
+   "background tasks"
+  ],
+  "requests": 1
+ },
+ "background_tasks.tutorial002": {
+  "chapter": "background-tasks",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "background tasks"
+  ],
+  "requests": 1
+ },
+ "bigger_applications.app.dependencies": {
+  "chapter": "bigger-applications",
+  "kind": "fragment",
+  "missing": []
+ },
+ "bigger_applications.app.internal.admin": {
+  "chapter": "bigger-applications",
+  "kind": "fragment",
+  "missing": []
+ },
+ "bigger_applications.app.main": {
+  "chapter": "bigger-applications",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "routers"
+  ],
+  "requests": 25
+ },
+ "bigger_applications.app.routers.items": {
+  "chapter": "bigger-applications",
+  "kind": "fragment",
+  "missing": []
+ },
+ "bigger_applications.app.routers.users": {
+  "chapter": "bigger-applications",
+  "kind": "fragment",
+  "missing": []
+ },
+ "body_fields.tutorial001": {
+  "chapter": "body-fields",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "param metadata",
+   "operation config"
+  ],
+  "requests": 4
+ },
+ "body_multiple_params.tutorial001": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "param metadata"
+  ],
+  "requests": 5
+ },
+ "body_multiple_params.tutorial002": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 9
+ },
+ "body_multiple_params.tutorial003": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "body_multiple_params.tutorial004": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [
+   "constraints"
+  ],
+  "requests": 6
+ },
+ "body_multiple_params.tutorial005": {
+  "chapter": "body-multiple-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 6
+ },
+ "body_nested_models.tutorial001": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": 5
+ },
+ "body_nested_models.tutorial002": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": 5
+ },
+ "body_nested_models.tutorial003": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 5
+ },
+ "body_nested_models.tutorial004": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 6
+ },
+ "body_nested_models.tutorial005": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 7
+ },
+ "body_nested_models.tutorial006": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 5
+ },
+ "body_nested_models.tutorial007": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 6
+ },
+ "body_nested_models.tutorial008": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 4
+ },
+ "body_nested_models.tutorial009": {
+  "chapter": "body-nested-models",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "body_updates.tutorial001": {
+  "chapter": "body-updates",
+  "kind": "app",
+  "missing": [
+   "response_model",
+   "jsonable_encoder"
+  ],
+  "requests": 3
+ },
+ "body_updates.tutorial002": {
+  "chapter": "body-updates",
+  "kind": "app",
+  "missing": [
+   "response_model",
+   "pydantic extras",
+   "jsonable_encoder"
+  ],
+  "requests": 4
+ },
+ "body.tutorial001": {
+  "chapter": "body",
+  "kind": "app",
+  "missing": [],
+  "requests": 18
+ },
+ "body.tutorial002": {
+  "chapter": "body",
+  "kind": "app",
+  "missing": [],
+  "requests": 6
+ },
+ "body.tutorial003": {
+  "chapter": "body",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "body.tutorial004": {
+  "chapter": "body",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "cookie_param_models.tutorial001": {
+  "chapter": "cookie-param-models",
+  "kind": "app",
+  "missing": [
+   "model params"
+  ],
+  "requests": 5
+ },
+ "cookie_param_models.tutorial002": {
+  "chapter": "cookie-param-models",
+  "kind": "app",
+  "missing": [
+   "pydantic extras",
+   "model params"
+  ],
+  "requests": 5
+ },
+ "cookie_param_models.tutorial003": {
+  "chapter": "cookie-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "cookie_params.tutorial001": {
+  "chapter": "cookie-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 5
+ },
+ "cors.tutorial001": {
+  "chapter": "cors",
+  "kind": "app",
+  "missing": [
+   "middleware"
+  ],
+  "requests": 3
+ },
+ "debugging.tutorial001": {
+  "chapter": "debugging",
+  "kind": "app",
+  "missing": [],
+  "requests": 2
+ },
+ "dependencies.tutorial001": {
+  "chapter": "dependencies/index",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 6
+ },
+ "dependencies.tutorial002": {
+  "chapter": "dependencies/classes-as-dependencies",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 7
+ },
+ "dependencies.tutorial003": {
+  "chapter": "dependencies/classes-as-dependencies",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 7
+ },
+ "dependencies.tutorial004": {
+  "chapter": "dependencies/classes-as-dependencies",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 7
+ },
+ "dependencies.tutorial006": {
+  "chapter": "dependencies/dependencies-in-path-operation-decorators",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "model params"
+  ],
+  "requests": 5
+ },
+ "dependencies.tutorial007": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "fragment",
+  "missing": []
+ },
+ "dependencies.tutorial008": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "fragment",
+  "missing": []
+ },
+ "dependencies.tutorial008b": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 3
+ },
+ "dependencies.tutorial008c": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 3
+ },
+ "dependencies.tutorial008d": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 3
+ },
+ "dependencies.tutorial008e": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 1
+ },
+ "dependencies.tutorial010": {
+  "chapter": "dependencies/dependencies-with-yield",
+  "kind": "fragment",
+  "missing": []
+ },
+ "dependencies.tutorial012": {
+  "chapter": "dependencies/global-dependencies",
+  "kind": "fragment",
+  "missing": []
+ },
+ "dependencies.tutorial001_02": {
+  "chapter": "dependencies/index",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 6
+ },
+ "dependencies.tutorial005": {
+  "chapter": "dependencies/sub-dependencies",
+  "kind": "app",
+  "missing": [
+   "dependencies"
+  ],
+  "requests": 4
+ },
+ "encoder.tutorial001": {
+  "chapter": "encoder",
+  "kind": "app",
+  "missing": [
+   "rich types",
+   "jsonable_encoder"
+  ],
+  "requests": 3
+ },
+ "extra_data_types.tutorial001": {
+  "chapter": "extra-data-types",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 2
+ },
+ "extra_models.tutorial001": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [
+   "response_model",
+   "rich types"
+  ],
+  "requests": 2
+ },
+ "extra_models.tutorial002": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [
+   "response_model",
+   "rich types"
+  ],
+  "requests": 2
+ },
+ "extra_models.tutorial003": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [
+   "response_model"
+  ],
+  "requests": 3
+ },
+ "extra_models.tutorial004": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [
+   "response_model"
+  ],
+  "requests": 2
+ },
+ "extra_models.tutorial005": {
+  "chapter": "extra-models",
+  "kind": "app",
+  "missing": [
+   "response_model"
+  ],
+  "requests": 2
+ },
+ "first_steps.tutorial001": {
+  "chapter": "first-steps",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "first_steps.tutorial003": {
+  "chapter": "first-steps",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "frontend.tutorial001": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial002": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial003": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial004": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial005": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "frontend.tutorial006": {
+  "chapter": "frontend",
+  "kind": "fragment",
+  "missing": []
+ },
+ "handling_errors.tutorial001": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "handling_errors.tutorial002": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "handling_errors.tutorial003": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [
+   "response classes",
+   "exception handlers"
+  ],
+  "requests": 3
+ },
+ "handling_errors.tutorial004": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [
+   "response classes",
+   "exception handlers"
+  ],
+  "requests": 4
+ },
+ "handling_errors.tutorial005": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [
+   "response classes",
+   "exception handlers",
+   "jsonable_encoder"
+  ],
+  "requests": 3
+ },
+ "handling_errors.tutorial006": {
+  "chapter": "handling-errors",
+  "kind": "app",
+  "missing": [
+   "exception handlers"
+  ],
+  "requests": 4
+ },
+ "header_param_models.tutorial001": {
+  "chapter": "header-param-models",
+  "kind": "app",
+  "missing": [
+   "model params"
+  ],
+  "requests": 5
+ },
+ "header_param_models.tutorial002": {
+  "chapter": "header-param-models",
+  "kind": "app",
+  "missing": [
+   "pydantic extras",
+   "model params"
+  ],
+  "requests": 5
+ },
+ "header_param_models.tutorial003": {
+  "chapter": "header-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": 6
+ },
+ "header_param_models.tutorial004": {
+  "chapter": "header-param-models",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "header_params.tutorial001": {
+  "chapter": "header-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "header_params.tutorial002": {
+  "chapter": "header-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 5
+ },
+ "header_params.tutorial003": {
+  "chapter": "header-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "metadata.tutorial001": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [
+   "param metadata",
+   "operation config"
+  ],
+  "requests": 2
+ },
+ "metadata.tutorial001_1": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [
+   "param metadata",
+   "operation config"
+  ],
+  "requests": 2
+ },
+ "metadata.tutorial002": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [
+   "operation config"
+  ],
+  "requests": 3
+ },
+ "metadata.tutorial003": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [
+   "operation config"
+  ],
+  "requests": 5
+ },
+ "metadata.tutorial004": {
+  "chapter": "metadata",
+  "kind": "app",
+  "missing": [
+   "operation config"
+  ],
+  "requests": 3
+ },
+ "middleware.tutorial001": {
+  "chapter": "middleware",
+  "kind": "app",
+  "missing": [
+   "middleware",
+   "rich types"
+  ],
+  "requests": 1
+ },
+ "path_operation_configuration.tutorial001": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 2
+ },
+ "path_operation_configuration.tutorial002": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 4
+ },
+ "path_operation_configuration.tutorial002b": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [
+   "operation config"
+  ],
+  "requests": 3
+ },
+ "path_operation_configuration.tutorial003": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [
+   "param metadata",
+   "rich types",
+   "operation config"
+  ],
+  "requests": 2
+ },
+ "path_operation_configuration.tutorial004": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [
+   "rich types",
+   "operation config"
+  ],
+  "requests": 2
+ },
+ "path_operation_configuration.tutorial005": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [
+   "rich types",
+   "operation config"
+  ],
+  "requests": 2
+ },
+ "path_operation_configuration.tutorial006": {
+  "chapter": "path-operation-configuration",
+  "kind": "app",
+  "missing": [
+   "param metadata",
+   "operation config"
+  ],
+  "requests": 4
+ },
+ "path_params_numeric_validations.tutorial001": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 4
+ },
+ "path_params_numeric_validations.tutorial002": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 5
+ },
+ "path_params_numeric_validations.tutorial002_non_an": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 5
+ },
+ "path_params_numeric_validations.tutorial003": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 5
+ },
+ "path_params_numeric_validations.tutorial003_non_an": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 5
+ },
+ "path_params_numeric_validations.tutorial004": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "param metadata"
+  ],
+  "requests": 6
+ },
+ "path_params_numeric_validations.tutorial005": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "param metadata"
+  ],
+  "requests": 7
+ },
+ "path_params_numeric_validations.tutorial006": {
+  "chapter": "path-params-numeric-validations",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "param metadata"
+  ],
+  "requests": 7
+ },
+ "path_params.tutorial001": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "path_params.tutorial002": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "path_params.tutorial003": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "path_params.tutorial003b": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 2
+ },
+ "path_params.tutorial004": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "path_params.tutorial005": {
+  "chapter": "path-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 5
+ },
+ "query_param_models.tutorial001": {
+  "chapter": "query-param-models",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "rich types",
+   "model params"
+  ],
+  "requests": 5
+ },
+ "query_param_models.tutorial002": {
+  "chapter": "query-param-models",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "rich types",
+   "pydantic extras",
+   "model params"
+  ],
+  "requests": 5
+ },
+ "query_param_models.tutorial003": {
+  "chapter": "query-param-models",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "model params"
+  ],
+  "requests": 2
+ },
+ "query_param_models.tutorial004": {
+  "chapter": "query-param-models",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 4
+ },
+ "query_params_str_validations.tutorial001": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "query_params_str_validations.tutorial002": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints"
+  ],
+  "requests": 5
+ },
+ "query_params_str_validations.tutorial002_non_an": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints"
+  ],
+  "requests": 5
+ },
+ "query_params_str_validations.tutorial003": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints"
+  ],
+  "requests": 5
+ },
+ "query_params_str_validations.tutorial004": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints"
+  ],
+  "requests": 4
+ },
+ "query_params_str_validations.tutorial005": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints"
+  ],
+  "requests": 4
+ },
+ "query_params_str_validations.tutorial006": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints"
+  ],
+  "requests": 4
+ },
+ "query_params_str_validations.tutorial006c": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints"
+  ],
+  "requests": 7
+ },
+ "query_params_str_validations.tutorial007": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "param metadata"
+  ],
+  "requests": 4
+ },
+ "query_params_str_validations.tutorial008": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "param metadata",
+   "operation config"
+  ],
+  "requests": 4
+ },
+ "query_params_str_validations.tutorial009": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 4
+ },
+ "query_params_str_validations.tutorial010": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "constraints",
+   "param metadata",
+   "operation config"
+  ],
+  "requests": 5
+ },
+ "query_params_str_validations.tutorial011": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "query_params_str_validations.tutorial012": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "query_params_str_validations.tutorial013": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "model params"
+  ],
+  "requests": 3
+ },
+ "query_params_str_validations.tutorial014": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 3
+ },
+ "query_params_str_validations.tutorial015": {
+  "chapter": "query-params-str-validations",
+  "kind": "app",
+  "missing": [],
+  "requests": 5
+ },
+ "query_params.tutorial001": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "query_params.tutorial002": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "query_params.tutorial003": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 11
+ },
+ "query_params.tutorial004": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "query_params.tutorial005": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "query_params.tutorial006": {
+  "chapter": "query-params",
+  "kind": "app",
+  "missing": [],
+  "requests": 3
+ },
+ "request_files.tutorial001": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "rich types"
+  ],
+  "requests": 6
+ },
+ "request_files.tutorial001_02": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "rich types"
+  ],
+  "requests": 5
+ },
+ "request_files.tutorial001_03": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "param metadata",
+   "rich types",
+   "operation config"
+  ],
+  "requests": 3
+ },
+ "request_files.tutorial002": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "response classes",
+   "rich types"
+  ],
+  "requests": 6
+ },
+ "request_files.tutorial003": {
+  "chapter": "request-files",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "param metadata",
+   "response classes",
+   "rich types",
+   "operation config"
+  ],
+  "requests": 4
+ },
+ "request_form_models.tutorial001": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [
+   "forms/files"
+  ],
+  "requests": 6
+ },
+ "request_form_models.tutorial002": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "pydantic extras"
+  ],
+  "requests": 7
+ },
+ "request_form_models.tutorial003": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [
+   "forms/files"
+  ],
+  "requests": 3
+ },
+ "request_form_models.tutorial004": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [
+   "forms/files"
+  ],
+  "requests": 3
+ },
+ "request_form_models.tutorial005": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [
+   "forms/files"
+  ],
+  "requests": 4
+ },
+ "request_form_models.tutorial006": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "rich types"
+  ],
+  "requests": 7
+ },
+ "request_form_models.tutorial007": {
+  "chapter": "request-form-models",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "rich types"
+  ],
+  "requests": 9
+ },
+ "request_forms_and_files.tutorial001": {
+  "chapter": "request-forms-and-files",
+  "kind": "app",
+  "missing": [
+   "forms/files",
+   "rich types"
+  ],
+  "requests": 6
+ },
+ "request_forms.tutorial001": {
+  "chapter": "request-forms",
+  "kind": "app",
+  "missing": [
+   "forms/files"
+  ],
+  "requests": 6
+ },
+ "request_forms.tutorial002": {
+  "chapter": "request-forms",
+  "kind": "app",
+  "missing": [
+   "forms/files"
+  ],
+  "requests": 2
+ },
+ "response_model.tutorial001": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "response_model"
+  ],
+  "requests": 4
+ },
+ "response_model.tutorial001_01": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [],
+  "requests": 4
+ },
+ "response_model.tutorial002": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 2
+ },
+ "response_model.tutorial003": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "response_model",
+   "rich types"
+  ],
+  "requests": 2
+ },
+ "response_model.tutorial003_01": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "rich types"
+  ],
+  "requests": 2
+ },
+ "response_model.tutorial003_02": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "response classes"
+  ],
+  "requests": 3
+ },
+ "response_model.tutorial003_03": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "response classes"
+  ],
+  "requests": 2
+ },
+ "response_model.tutorial003_04": {
+  "chapter": "response-model",
+  "kind": "fragment",
+  "missing": []
+ },
+ "response_model.tutorial003_05": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "response_model",
+   "response classes"
+  ],
+  "requests": 3
+ },
+ "response_model.tutorial004": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "response_model"
+  ],
+  "requests": 4
+ },
+ "response_model.tutorial005": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "response_model"
+  ],
+  "requests": 3
+ },
+ "response_model.tutorial006": {
+  "chapter": "response-model",
+  "kind": "app",
+  "missing": [
+   "response_model"
+  ],
+  "requests": 3
+ },
+ "response_status_code.tutorial001": {
+  "chapter": "response-status-code",
+  "kind": "app",
+  "missing": [],
+  "requests": 2
+ },
+ "response_status_code.tutorial002": {
+  "chapter": "response-status-code",
+  "kind": "app",
+  "missing": [],
+  "requests": 2
+ },
+ "schema_extra_example.tutorial001": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [
+   "pydantic extras"
+  ],
+  "requests": 2
+ },
+ "schema_extra_example.tutorial002": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 2
+ },
+ "schema_extra_example.tutorial003": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 2
+ },
+ "schema_extra_example.tutorial004": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 2
+ },
+ "schema_extra_example.tutorial005": {
+  "chapter": "schema-extra-example",
+  "kind": "app",
+  "missing": [
+   "param metadata"
+  ],
+  "requests": 2
+ },
+ "security.tutorial001": {
+  "chapter": "security/get-current-user",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "security"
+  ],
+  "requests": 4
+ },
+ "security.tutorial002": {
+  "chapter": "security/get-current-user",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "security"
+  ],
+  "requests": 3
+ },
+ "security.tutorial004": {
+  "chapter": "security/oauth2-jwt",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "security",
+   "rich types"
+  ],
+  "requests": 14
+ },
+ "security.tutorial003": {
+  "chapter": "security/simple-oauth2",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "security"
+  ],
+  "requests": 9
+ },
+ "server_sent_events.tutorial001": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [
+   "param metadata",
+   "response classes",
+   "operation config"
+  ],
+  "requests": 5
+ },
+ "server_sent_events.tutorial002": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [
+   "response classes"
+  ],
+  "requests": 2
+ },
+ "server_sent_events.tutorial003": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [
+   "response classes"
+  ],
+  "requests": 2
+ },
+ "server_sent_events.tutorial004": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [
+   "response classes"
+  ],
+  "requests": 4
+ },
+ "server_sent_events.tutorial005": {
+  "chapter": "server-sent-events",
+  "kind": "app",
+  "missing": [
+   "response classes"
+  ],
+  "requests": 2
+ },
+ "sql_databases.tutorial001": {
+  "chapter": "sql-databases",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "constraints",
+   "lifespan/events",
+   "database"
+  ],
+  "requests": 8
+ },
+ "sql_databases.tutorial002": {
+  "chapter": "sql-databases",
+  "kind": "app",
+  "missing": [
+   "dependencies",
+   "constraints",
+   "response_model",
+   "lifespan/events",
+   "database",
+   "pydantic extras"
+  ],
+  "requests": 10
+ },
+ "static_files.tutorial001": {
+  "chapter": "static-files",
+  "kind": "app",
+  "missing": [
+   "routers",
+   "static files"
+  ],
+  "requests": 3
+ },
+ "stream_json_lines.tutorial001": {
+  "chapter": "stream-json-lines",
+  "kind": "app",
+  "missing": [
+   "param metadata",
+   "operation config"
+  ],
+  "requests": 5
+ },
+ "app_testing.app_a.main": {
+  "chapter": "testing",
+  "kind": "app",
+  "missing": [],
+  "requests": 2
+ },
+ "app_testing.app_a.test_main": {
+  "chapter": "testing",
+  "kind": "fragment",
+  "missing": []
+ },
+ "app_testing.app_b.main": {
+  "chapter": "testing",
+  "kind": "app",
+  "missing": [
+   "response_model",
+   "model params"
+  ],
+  "requests": 6
+ },
+ "app_testing.app_b.test_main": {
+  "chapter": "testing",
+  "kind": "fragment",
+  "missing": []
+ },
+ "app_testing.tutorial001": {
+  "chapter": "testing",
+  "kind": "app",
+  "missing": [],
+  "requests": 2
+ }
+}

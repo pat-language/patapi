@@ -1,0 +1,8 @@
+# the tests import the libraries as a program depending on them does
+[package]
+name = "patapi_tests"
+entry = "test_app.pat"
+
+[dependencies]
+patapi = { path = "../src" }
+patdyn = { path = "../../patdyn/src" }

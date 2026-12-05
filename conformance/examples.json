@@ -1,0 +1,287 @@
+{
+ "background-tasks": [
+  "background_tasks/tutorial001.py",
+  "background_tasks/tutorial002.py"
+ ],
+ "bigger-applications": [
+  "bigger_applications/app/dependencies.py",
+  "bigger_applications/app/internal/admin.py",
+  "bigger_applications/app/main.py",
+  "bigger_applications/app/routers/items.py",
+  "bigger_applications/app/routers/users.py"
+ ],
+ "body-fields": [
+  "body_fields/tutorial001.py"
+ ],
+ "body-multiple-params": [
+  "body_multiple_params/tutorial001.py",
+  "body_multiple_params/tutorial002.py",
+  "body_multiple_params/tutorial003.py",
+  "body_multiple_params/tutorial004.py",
+  "body_multiple_params/tutorial005.py"
+ ],
+ "body-nested-models": [
+  "body_nested_models/tutorial001.py",
+  "body_nested_models/tutorial002.py",
+  "body_nested_models/tutorial003.py",
+  "body_nested_models/tutorial004.py",
+  "body_nested_models/tutorial005.py",
+  "body_nested_models/tutorial006.py",
+  "body_nested_models/tutorial007.py",
+  "body_nested_models/tutorial008.py",
+  "body_nested_models/tutorial009.py"
+ ],
+ "body-updates": [
+  "body_updates/tutorial001.py",
+  "body_updates/tutorial002.py"
+ ],
+ "body": [
+  "body/tutorial001.py",
+  "body/tutorial002.py",
+  "body/tutorial003.py",
+  "body/tutorial004.py"
+ ],
+ "cookie-param-models": [
+  "cookie_param_models/tutorial001.py",
+  "cookie_param_models/tutorial002.py",
+  "cookie_param_models/tutorial003.py"
+ ],
+ "cookie-params": [
+  "cookie_params/tutorial001.py"
+ ],
+ "cors": [
+  "cors/tutorial001.py"
+ ],
+ "debugging": [
+  "debugging/tutorial001.py"
+ ],
+ "dependencies/classes-as-dependencies": [
+  "dependencies/tutorial001.py",
+  "dependencies/tutorial002.py",
+  "dependencies/tutorial003.py",
+  "dependencies/tutorial004.py"
+ ],
+ "dependencies/dependencies-in-path-operation-decorators": [
+  "dependencies/tutorial006.py"
+ ],
+ "dependencies/dependencies-with-yield": [
+  "dependencies/tutorial007.py",
+  "dependencies/tutorial008.py",
+  "dependencies/tutorial008b.py",
+  "dependencies/tutorial008c.py",
+  "dependencies/tutorial008d.py",
+  "dependencies/tutorial008e.py",
+  "dependencies/tutorial010.py"
+ ],
+ "dependencies/global-dependencies": [
+  "dependencies/tutorial012.py"
+ ],
+ "dependencies/index": [
+  "dependencies/tutorial001.py",
+  "dependencies/tutorial001_02.py"
+ ],
+ "dependencies/sub-dependencies": [
+  "dependencies/tutorial005.py"
+ ],
+ "encoder": [
+  "encoder/tutorial001.py"
+ ],
+ "extra-data-types": [
+  "extra_data_types/tutorial001.py"
+ ],
+ "extra-models": [
+  "extra_models/tutorial001.py",
+  "extra_models/tutorial002.py",
+  "extra_models/tutorial003.py",
+  "extra_models/tutorial004.py",
+  "extra_models/tutorial005.py"
+ ],
+ "first-steps": [
+  "first_steps/tutorial001.py",
+  "first_steps/tutorial003.py"
+ ],
+ "frontend": [
+  "frontend/tutorial001.py",
+  "frontend/tutorial002.py",
+  "frontend/tutorial003.py",
+  "frontend/tutorial004.py",
+  "frontend/tutorial005.py",
+  "frontend/tutorial006.py"
+ ],
+ "handling-errors": [
+  "handling_errors/tutorial001.py",
+  "handling_errors/tutorial002.py",
+  "handling_errors/tutorial003.py",
+  "handling_errors/tutorial004.py",
+  "handling_errors/tutorial005.py",
+  "handling_errors/tutorial006.py"
+ ],
+ "header-param-models": [
+  "header_param_models/tutorial001.py",
+  "header_param_models/tutorial002.py",
+  "header_param_models/tutorial003.py",
+  "header_param_models/tutorial004.py"
+ ],
+ "header-params": [
+  "header_params/tutorial001.py",
+  "header_params/tutorial002.py",
+  "header_params/tutorial003.py"
+ ],
+ "index": [],
+ "metadata": [
+  "metadata/tutorial001.py",
+  "metadata/tutorial001_1.py",
+  "metadata/tutorial002.py",
+  "metadata/tutorial003.py",
+  "metadata/tutorial004.py"
+ ],
+ "middleware": [
+  "middleware/tutorial001.py"
+ ],
+ "path-operation-configuration": [
+  "path_operation_configuration/tutorial001.py",
+  "path_operation_configuration/tutorial002.py",
+  "path_operation_configuration/tutorial002b.py",
+  "path_operation_configuration/tutorial003.py",
+  "path_operation_configuration/tutorial004.py",
+  "path_operation_configuration/tutorial005.py",
+  "path_operation_configuration/tutorial006.py"
+ ],
+ "path-params-numeric-validations": [
+  "path_params_numeric_validations/tutorial001.py",
+  "path_params_numeric_validations/tutorial002.py",
+  "path_params_numeric_validations/tutorial002_non_an.py",
+  "path_params_numeric_validations/tutorial003.py",
+  "path_params_numeric_validations/tutorial003_non_an.py",
+  "path_params_numeric_validations/tutorial004.py",
+  "path_params_numeric_validations/tutorial005.py",
+  "path_params_numeric_validations/tutorial006.py"
+ ],
+ "path-params": [
+  "path_params/tutorial001.py",
+  "path_params/tutorial002.py",
+  "path_params/tutorial003.py",
+  "path_params/tutorial003b.py",
+  "path_params/tutorial004.py",
+  "path_params/tutorial005.py"
+ ],
+ "query-param-models": [
+  "query_param_models/tutorial001.py",
+  "query_param_models/tutorial002.py",
+  "query_param_models/tutorial003.py",
+  "query_param_models/tutorial004.py"
+ ],
+ "query-params-str-validations": [
+  "query_params_str_validations/tutorial001.py",
+  "query_params_str_validations/tutorial002.py",
+  "query_params_str_validations/tutorial002_non_an.py",
+  "query_params_str_validations/tutorial003.py",
+  "query_params_str_validations/tutorial004.py",
+  "query_params_str_validations/tutorial005.py",
+  "query_params_str_validations/tutorial006.py",
+  "query_params_str_validations/tutorial006c.py",
+  "query_params_str_validations/tutorial007.py",
+  "query_params_str_validations/tutorial008.py",
+  "query_params_str_validations/tutorial009.py",
+  "query_params_str_validations/tutorial010.py",
+  "query_params_str_validations/tutorial011.py",
+  "query_params_str_validations/tutorial012.py",
+  "query_params_str_validations/tutorial013.py",
+  "query_params_str_validations/tutorial014.py",
+  "query_params_str_validations/tutorial015.py"
+ ],
+ "query-params": [
+  "query_params/tutorial001.py",
+  "query_params/tutorial002.py",
+  "query_params/tutorial003.py",
+  "query_params/tutorial004.py",
+  "query_params/tutorial005.py",
+  "query_params/tutorial006.py"
+ ],
+ "request-files": [
+  "request_files/tutorial001.py",
+  "request_files/tutorial001_02.py",
+  "request_files/tutorial001_03.py",
+  "request_files/tutorial002.py",
+  "request_files/tutorial003.py"
+ ],
+ "request-form-models": [
+  "request_form_models/tutorial001.py",
+  "request_form_models/tutorial002.py",
+  "request_form_models/tutorial003.py",
+  "request_form_models/tutorial004.py",
+  "request_form_models/tutorial005.py",
+  "request_form_models/tutorial006.py",
+  "request_form_models/tutorial007.py"
+ ],
+ "request-forms-and-files": [
+  "request_forms_and_files/tutorial001.py"
+ ],
+ "request-forms": [
+  "request_forms/tutorial001.py",
+  "request_forms/tutorial002.py"
+ ],
+ "response-model": [
+  "response_model/tutorial001.py",
+  "response_model/tutorial001_01.py",
+  "response_model/tutorial002.py",
+  "response_model/tutorial003.py",
+  "response_model/tutorial003_01.py",
+  "response_model/tutorial003_02.py",
+  "response_model/tutorial003_03.py",
+  "response_model/tutorial003_04.py",
+  "response_model/tutorial003_05.py",
+  "response_model/tutorial004.py",
+  "response_model/tutorial005.py",
+  "response_model/tutorial006.py"
+ ],
+ "response-status-code": [
+  "response_status_code/tutorial001.py",
+  "response_status_code/tutorial002.py"
+ ],
+ "schema-extra-example": [
+  "schema_extra_example/tutorial001.py",
+  "schema_extra_example/tutorial002.py",
+  "schema_extra_example/tutorial003.py",
+  "schema_extra_example/tutorial004.py",
+  "schema_extra_example/tutorial005.py"
+ ],
+ "security/first-steps": [
+  "security/tutorial001.py"
+ ],
+ "security/get-current-user": [
+  "security/tutorial001.py",
+  "security/tutorial002.py"
+ ],
+ "security/index": [],
+ "security/oauth2-jwt": [
+  "security/tutorial004.py"
+ ],
+ "security/simple-oauth2": [
+  "security/tutorial003.py"
+ ],
+ "server-sent-events": [
+  "server_sent_events/tutorial001.py",
+  "server_sent_events/tutorial002.py",
+  "server_sent_events/tutorial003.py",
+  "server_sent_events/tutorial004.py",
+  "server_sent_events/tutorial005.py"
+ ],
+ "sql-databases": [
+  "sql_databases/tutorial001.py",
+  "sql_databases/tutorial002.py"
+ ],
+ "static-files": [
+  "static_files/tutorial001.py"
+ ],
+ "stream-json-lines": [
+  "stream_json_lines/tutorial001.py"
+ ],
+ "testing": [
+  "app_testing/app_a/main.py",
+  "app_testing/app_a/test_main.py",
+  "app_testing/app_b/main.py",
+  "app_testing/app_b/test_main.py",
+  "app_testing/tutorial001.py"
+ ]
+}
